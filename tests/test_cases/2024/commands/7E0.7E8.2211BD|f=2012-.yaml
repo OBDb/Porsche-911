@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.2211BD|f=2012-
 test_cases:
 - expected_values:
-    911_OIL_LEVEL_WARN: 1.2632
+    911_EOT_ECM: 42.7
   response: 7E8056211BD0C56
 - expected_values:
-    911_OIL_LEVEL_WARN: 1.4284
+    911_EOT_ECM: 84
   response: 7E8056211BD0DF3
 - expected_values:
-    911_OIL_LEVEL_WARN: 1.4352
+    911_EOT_ECM: 85.7
   response: 7E8056211BD0E04
