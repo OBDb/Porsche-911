@@ -274,7 +274,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1008"}, "freq": 30, "filter": { "from": 2012 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021, 2022, 2023], "from": 2025 },
   "signals": [
-    {"id": "911_FLI", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Fuel level"}
+    {"id": "911_FLI", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "100B"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021, 2022, 2023], "from": 2025 },
   "signals": [
@@ -410,7 +410,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1102"}, "freq": 5, "filter": { "from": 2012 }, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
-    {"id": "911_EOT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "911_EOT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1106"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021, 2022, 2023], "from": 2025 },
   "signals": [
@@ -1186,7 +1186,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2206"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2015, "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024], "from": 2026 },
   "signals": [
-    {"id": "911_FUEL_LEVEL_7E0_2206", "path": "Fuel", "fmt": { "len": 8, "max": 255, "nullmax": 255, "unit": "liters" }, "name": "Fuel level"}
+    {"id": "911_FUEL_LEVEL_7E0_2206", "path": "Fuel", "fmt": { "len": 8, "max": 255, "nullmax": 255, "unit": "liters" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2609"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
@@ -1299,7 +1299,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F406"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021, 2022, 2023], "from": 2026 },
   "signals": [
-    {"id": "911_SHORT_TERM_FUEL_TRIM_1", "path": "Fuel", "fmt": { "len": 8, "max": 99.2187, "min": -100, "mul": 25, "div": 32, "add": -100, "unit": "percent" }, "name": "Short term fuel trim bank 1"}
+    {"id": "911_SHORT_TERM_FUEL_TRIM_1", "path": "Fuel", "fmt": { "len": 8, "max": 99.2187, "min": -100, "mul": 25, "div": 32, "add": -100, "unit": "percent" }, "name": "Short term fuel trim bank 1", "suggestedMetric": "shortTermFuelTrim"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F407"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021, 2022, 2023], "from": 2026 },
   "signals": [
@@ -1307,7 +1307,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F40C"}, "freq": 0.25, "filter": { "from": 2012 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021, 2022, 2023], "from": 2026 },
   "signals": [
-    {"id": "911_RPM", "path": "Movement", "fmt": { "len": 16, "max": 7000, "div": 4, "unit": "rpm" }, "name": "Engine RPM"}
+    {"id": "911_RPM", "path": "Movement", "fmt": { "len": 16, "max": 7000, "div": 4, "unit": "rpm" }, "name": "Engine RPM", "suggestedMetric": "engineSpeed"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F40D"}, "freq": 0.25, "filter": { "from": 2012 }, "dbgfilter": { "to": 2015, "years": [2019, 2020, 2021, 2023], "from": 2027 },
   "signals": [
@@ -1331,7 +1331,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F431"}, "freq": 5, "filter": { "from": 2012 }, "dbgfilter": { "to": 2015, "years": [2019, 2020, 2021, 2023], "from": 2027 },
   "signals": [
-    {"id": "911_CLR_DIST", "path": "DTCs", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance traveled since dtcs cleared"}
+    {"id": "911_CLR_DIST", "path": "DTCs", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance traveled since dtcs cleared", "suggestedMetric": "distanceSinceDTCsCleared"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F433"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2020, 2021, 2022, 2023], "from": 2026 },
   "signals": [
@@ -1506,7 +1506,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "103D"}, "freq": 30, "filter": { "from": 2012 },
   "signals": [
-    {"id": "911_ODO_3", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer"}
+    {"id": "911_ODO_3", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "105A"}, "freq": 3600, "filter": { "from": 2020 }, "dbgfilter": { "to": 2023, "from": 2026 },
   "signals": [
@@ -1818,7 +1818,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "fcm1": true, "dbg": true, "cmd": {"22": "38BF"}, "freq": 5, "filter": { "from": 2012 },
   "signals": [
-    {"id": "911_ATF_T_2", "path": "Transmission", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "celsius" }, "name": "Transmission fluid temperature 2"}
+    {"id": "911_ATF_T_2", "path": "Transmission", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "celsius" }, "name": "Transmission fluid temperature 2", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "fcm1": true, "dbg": true, "cmd": {"22": "38C0"}, "freq": 3600, "filter": { "from": 2012 },
   "signals": [
@@ -1939,7 +1939,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "F40D"}, "freq": 0.25, "filter": { "from": 2012 }, "dbgfilter": { "to": 2023, "from": 2026 },
   "signals": [
-    {"id": "911_VSS_7E1", "path": "Movement", "fmt": { "len": 8, "max": 255, "nullmax": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "911_VSS_7E1", "path": "Movement", "fmt": { "len": 8, "max": 255, "nullmax": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "F449"}, "freq": 0.25, "filter": { "from": 2012 }, "dbgfilter": { "to": 2023, "from": 2026 },
   "signals": [
