@@ -273,6 +273,8 @@ unsupported_commands_by_ecu:
   - 767.7D1.220838
   - 767.7D1.222431
   "7E0":
+  - 7E0.010D:VSS
+  - 7E0.012F:FLI
   - 7E0.22100C
   - 7E0.22105C
   - 7E0.22105E
