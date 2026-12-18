@@ -10,5 +10,5 @@ test_cases:
     CATEMP21: 523.5
   response: 7E804413D1603
 - expected_values:
-    CATEMP21: 552.3
-  response: 7E804413D1723
+    CATEMP21: 551.8
+  response: 7E804413D171E

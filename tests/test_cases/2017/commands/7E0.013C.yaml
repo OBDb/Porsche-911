@@ -4,11 +4,8 @@ test_cases:
     CATEMP11: 393.3
   response: 7E804413C10ED
 - expected_values:
-    CATEMP11: 522.4
-  response: 7E804413C15F8
+    CATEMP11: 471.6
+  response: 7E804413C13FC
 - expected_values:
-    CATEMP11: 525.4
-  response: 7E804413C1616
-- expected_values:
-    CATEMP11: 555.1
-  response: 7E804413C173F
+    CATEMP11: 549.8
+  response: 7E804413C170A
