@@ -4,42 +4,32 @@ test_cases:
     911_TID_FR: 565359742
     911_TPOS_FR: FR
     911_TPS_FR: 2
-    911_TPW_FR: 7
+    911_TPW_FR: 6.9
     911_TP_FR: 1.9
-    911_TT_FR: 13
+    911_TT_FR: 11
   response: |-
     775100D6218A121B2B4
-    775217E01FF13351446
+    775217E01FF13331445
 - expected_values:
     911_TID_FR: 565359742
     911_TPOS_FR: FR
     911_TPS_FR: 2
     911_TPW_FR: 6.9
-    911_TP_FR: 1.9
-    911_TT_FR: 14
+    911_TP_FR: 2
+    911_TT_FR: 23
   response: |-
     775100D6218A121B2B4
-    775217E01FF13361445
+    775217E01FF143F1445
 - expected_values:
     911_TID_FR: 565359742
     911_TPOS_FR: FR
     911_TPS_FR: 2
-    911_TPW_FR: 7
+    911_TPW_FR: 6.9
     911_TP_FR: 2
     911_TT_FR: 24
   response: |-
     775100D6218A121B2B4
-    775217E01FF14401446
-- expected_values:
-    911_TID_FR: 565359742
-    911_TPOS_FR: FR
-    911_TPS_FR: 2
-    911_TPW_FR: 7
-    911_TP_FR: 2.1
-    911_TT_FR: 23
-  response: |-
-    775100D6218A121B2B4
-    775217E01FF153F1446
+    775217E01FF14401445
 - expected_values:
     911_TID_FR: 565359742
     911_TPOS_FR: FR
