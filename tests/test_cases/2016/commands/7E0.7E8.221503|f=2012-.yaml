@@ -7,5 +7,5 @@ test_cases:
     911_EOP: 19.07452
   response: 7E8056215031EFF
 - expected_values:
-    911_EOP: 32.10337
-  response: 7E805621503342B
+    911_EOP: 65.91346
+  response: 7E8056215036B1C

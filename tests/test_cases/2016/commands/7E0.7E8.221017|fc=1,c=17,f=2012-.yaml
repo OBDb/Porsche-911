@@ -1,11 +1,14 @@
 command_id: 7E0.7E8.221017|fc=1,c=17,f=2012-
 test_cases:
 - expected_values:
-    911_A_C_REFRIGERANT_PRES: 23902
-  response: 7E8056210172EAF
-- expected_values:
     911_A_C_REFRIGERANT_PRES: 23966
   response: 7E8056210172ECF
 - expected_values:
-    911_A_C_REFRIGERANT_PRES: 23996
-  response: 7E8056210172EDE
+    911_A_C_REFRIGERANT_PRES: 24062
+  response: 7E8056210172EFF
+- expected_values:
+    911_A_C_REFRIGERANT_PRES: 24064
+  response: 7E8056210172F00
+- expected_values:
+    911_A_C_REFRIGERANT_PRES: 38562
+  response: 7E8056210174B51

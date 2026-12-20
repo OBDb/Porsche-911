@@ -4,8 +4,5 @@ test_cases:
     911_ACCEL_PEDAL_POS_1: 14.90196
   response: 7E80462F44926
 - expected_values:
-    911_ACCEL_PEDAL_POS_1: 22.35294
-  response: 7E80462F44939
-- expected_values:
-    911_ACCEL_PEDAL_POS_1: 23.52941
-  response: 7E80462F4493C
+    911_ACCEL_PEDAL_POS_1: 39.60784
+  response: 7E80462F44965

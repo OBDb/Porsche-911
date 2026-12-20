@@ -7,5 +7,5 @@ test_cases:
     911_RPM: 639.5
   response: 7E80562F40C09FE
 - expected_values:
-    911_RPM: 2142.25
-  response: 7E80562F40C2179
+    911_RPM: 4326.75
+  response: 7E80562F40C439B

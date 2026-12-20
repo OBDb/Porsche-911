@@ -10,5 +10,5 @@ test_cases:
     911_EXH_GAS_T: 446.6
   response: 7E80562F43C1302
 - expected_values:
-    911_EXH_GAS_T: 550.8
-  response: 7E80562F43C1714
+    911_EXH_GAS_T: 715.9
+  response: 7E80562F43C1D87
