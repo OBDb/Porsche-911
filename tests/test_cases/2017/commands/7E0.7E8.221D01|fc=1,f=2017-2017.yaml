@@ -1,0 +1,11 @@
+# Observed positive replies; no VIN or session metadata.
+command_id: 7E0.7E8.221D01|fc=1,f=2017-2017
+test_cases:
+- expected_values:
+    911_MAP_CMD_1D01_RAW: 1191300848
+  response: |-
+    7E807621D014701CEF0
+- expected_values:
+    911_MAP_CMD_1D01_RAW: 1188973528
+  response: |-
+    7E807621D0146DE4BD8
