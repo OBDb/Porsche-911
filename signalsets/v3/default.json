@@ -6,6 +6,38 @@
     { "hdr": "7E1", "type": "transmission" }
   ],
   "commands": [
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1009"}, "freq": 5, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id":"911_VSS_FILTERED_1009","path":"Movement","fmt":{"len":8,"max":255,"unit":"kilometersPerHour"},"name":"Vehicle speed, filtered (candidate)","description":"Experimental MY2017: Correlates with standard OBD vehicle speed."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1014"}, "freq": 2, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id":"911_GEAR_1014","path":"Transmission","fmt":{"len":8,"max":7,"unit":"scalar"},"name":"Engaged gear candidate","description":"Experimental MY2017: Values 1-7 follow RPM/speed ratio clusters. Zero and reverse not confirmed."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1100"}, "freq": 30, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id":"911_ECT_1100","path":"Engine","fmt":{"len":16,"max":511.9921875,"div":128,"unit":"celsius"},"name":"Engine coolant temperature candidate","description":"Experimental MY2017: Agrees with standard ECT on two driving sessions."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1129"}, "freq": 30, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id":"911_IAT_1129","path":"Engine","fmt":{"len":16,"max":511.9921875,"div":128,"unit":"celsius"},"name":"Intake air temperature candidate","description":"Experimental MY2017: Agrees with standard IAT; location and negative encoding unverified."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1328"}, "freq": 10, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id":"911_PDK_T_1328","path":"Transmission","fmt":{"len":8,"min":-40,"max":215,"add":-40,"unit":"celsius"},"name":"PDK oil temperature candidate","description":"Experimental MY2017: Exact sensing location not independently confirmed."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1D00"}, "freq": 5, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id":"911_MAP_1D00","path":"Engine","fmt":{"len":16,"max":511.9921875,"div":128,"unit":"kilopascal"},"name":"Intake manifold absolute pressure candidate","description":"Experimental MY2017: Correlates with standard MAP, differences remain."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1D01"}, "freq": 5, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id":"911_MAP_CMD_1D01_RAW","path":"Engine","fmt":{"len":32,"max":4294967295,"unit":"scalar"},"name":"Intake manifold commanded pressure candidate (raw IEEE-754)","description":"Experimental MY2017: Reinterpret unsigned 32-bit field as big-endian IEEE-754 float in Pa then divide by 1000 for kPa; schema lacks float support."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "4010"}, "freq": 5, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id":"911_BRAKE_PRESSURE_4010","path":"Control","fmt":{"bix":80,"len":16,"max":655350,"mul":10,"unit":"kilopascal"},"name":"Brake pressure candidate","description":"Experimental MY2017: Pedal response confirmed; 10 kPa/count assumed and not reference-calibrated. Not for safety decisions."}
+  ]},
 { "hdr": "70B", "rax": "775", "fcm1": true, "cmd": {"22": "18A0"}, "freq": 5, "filter": { "from": 2015 }, "dbgfilter": { "to": 2015, "years": [2019, 2020, 2021, 2023], "from": 2027 },
   "signals": [
     {"id": "911_TID_RL", "path": "Tires", "fmt": {           "len": 32, "max": 4294967295,                                         "unit": "scalar"  }, "name": "Rear left tire sensor id"},
