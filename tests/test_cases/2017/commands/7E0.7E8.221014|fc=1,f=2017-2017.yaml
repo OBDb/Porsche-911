@@ -1,0 +1,11 @@
+# Observed positive replies; no VIN or session metadata.
+command_id: 7E0.7E8.221014|fc=1,f=2017-2017
+test_cases:
+- expected_values:
+    911_GEAR_1014: 0
+  response: |-
+    7E80462101400
+- expected_values:
+    911_GEAR_1014: 2
+  response: |-
+    7E80462101402
