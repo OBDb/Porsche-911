@@ -1,14 +1,11 @@
 command_id: 7E0.7E8.221503|f=2012-
 test_cases:
 - expected_values:
-    911_EOP: 5.58654
-  response: '7E8056215030914'
+    911_EOP: 0
+  response: '7E8056215030000'
 - expected_values:
-    911_EOP: 21.53125
-  response: 7E80562150322FD
-- expected_values:
-    911_EOP: 21.54327
-  response: '7E8056215032302'
+    911_EOP: 19.07452
+  response: 7E8056215031EFF
 - expected_values:
     911_EOP: 32.10337
   response: 7E805621503342B

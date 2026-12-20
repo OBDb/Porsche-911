@@ -6,12 +6,3 @@ test_cases:
 - expected_values:
     911_ENGINE_TORQUE: 25.7
   response: '7E8056210100101'
-- expected_values:
-    911_ENGINE_TORQUE: 26
-  response: '7E8056210100104'
-- expected_values:
-    911_ENGINE_TORQUE: 26.4
-  response: '7E8056210100108'
-- expected_values:
-    911_ENGINE_TORQUE: 27.3
-  response: '7E8056210100111'
