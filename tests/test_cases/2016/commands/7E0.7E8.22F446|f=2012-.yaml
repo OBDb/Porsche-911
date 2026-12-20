@@ -4,5 +4,8 @@ test_cases:
     911_AAT_V4: 18
   response: 7E80462F4463A
 - expected_values:
+    911_AAT_V4: 19
+  response: 7E80462F4463B
+- expected_values:
     911_AAT_V4: 215
   response: 7E80462F446FF

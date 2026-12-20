@@ -7,5 +7,5 @@ test_cases:
     911_TQ_LOSS_ADPT_IDLE: 947.2
   response: '7E8056212252500'
 - expected_values:
-    911_TQ_LOSS_ADPT_IDLE: 1150.8
-  response: 7E8056212252CF4
+    911_TQ_LOSS_ADPT_IDLE: 1157.1
+  response: 7E8056212252D33

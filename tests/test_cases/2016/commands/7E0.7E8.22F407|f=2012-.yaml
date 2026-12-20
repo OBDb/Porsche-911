@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22F407|f=2012-
 test_cases:
 - expected_values:
+    911_LONG_TERM_FUEL_TRIM_1: 0
+  response: 7E80462F40780
+- expected_values:
     911_LONG_TERM_FUEL_TRIM_1: 1.5625
   response: 7E80462F40782
 - expected_values:

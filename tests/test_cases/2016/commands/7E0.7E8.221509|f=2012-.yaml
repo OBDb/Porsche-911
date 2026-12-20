@@ -4,8 +4,11 @@ test_cases:
     911_AMBIENT_AIR_P: 227.604
   response: 7E80562150916CC
 - expected_values:
-    911_AMBIENT_AIR_P: 258.843
-  response: 7E80562150919ED
+    911_AMBIENT_AIR_P: 249.444
+  response: 7E80562150918FC
+- expected_values:
+    911_AMBIENT_AIR_P: 249.6
+  response: '7E8056215091900'
 - expected_values:
     911_AMBIENT_AIR_P: 259.623
   response: 7E8056215091A01

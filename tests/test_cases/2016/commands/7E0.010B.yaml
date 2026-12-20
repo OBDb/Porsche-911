@@ -1,29 +1,8 @@
 command_id: 7E0.010B
 test_cases:
 - expected_values:
-    MAP: 29
-  response: 7E803410B1D
+    MAP: 28
+  response: 7E803410B1C
 - expected_values:
-    MAP: 32
-  response: 7E803410B20
-- expected_values:
-    MAP: 33
-  response: 7E803410B21
-- expected_values:
-    MAP: 36
-  response: 7E803410B24
-- expected_values:
-    MAP: 37
-  response: 7E803410B25
-- expected_values:
-    MAP: 41
-  response: 7E803410B29
-- expected_values:
-    MAP: 42
-  response: 7E803410B2A
-- expected_values:
-    MAP: 45
-  response: 7E803410B2D
-- expected_values:
-    MAP: 89
-  response: 7E803410B59
+    MAP: 99
+  response: 7E803410B63

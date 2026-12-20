@@ -18,3 +18,12 @@ test_cases:
 - expected_values:
     911_CLT_FAN_REQ_AC: 50.02429
   response: '7E8056210181002'
+- expected_values:
+    911_CLT_FAN_REQ_AC: 51.66002
+  response: '7E8056210181088'
+- expected_values:
+    911_CLT_FAN_REQ_AC: 54.12584
+  response: '7E8056210181152'
+- expected_values:
+    911_CLT_FAN_REQ_AC: 56.57944
+  response: 7E805621018121B
