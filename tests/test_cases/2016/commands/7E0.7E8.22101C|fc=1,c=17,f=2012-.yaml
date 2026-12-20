@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22101C|fc=1,c=17,f=2012-
+test_cases:
+- expected_values:
+    911_GENERATOR_LOAD_SIG: 12.88
+  response: 7E80562101C0508
+- expected_values:
+    911_GENERATOR_LOAD_SIG: 24.34
+  response: 7E80562101C0982
+- expected_values:
+    911_GENERATOR_LOAD_SIG: 28.32
+  response: 7E80562101C0B10
+- expected_values:
+    911_GENERATOR_LOAD_SIG: 28.63
+  response: 7E80562101C0B2F
+- expected_values:
+    911_GENERATOR_LOAD_SIG: 28.8
+  response: 7E80562101C0B40

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221107|f=2012-
+test_cases:
+- expected_values:
+    911_INJ_QTY_DEV_CYL_5: 20.45
+  response: 7E80562110707FD
+- expected_values:
+    911_INJ_QTY_DEV_CYL_5: 25.61
+  response: 7E8056211070A01
+- expected_values:
+    911_INJ_QTY_DEV_CYL_5: 53.83
+  response: '7E8056211071507'

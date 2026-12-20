@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F43C|f=2012-
+test_cases:
+- expected_values:
+    911_EXH_GAS_T: 373.5
+  response: 7E80562F43C1027
+- expected_values:
+    911_EXH_GAS_T: 395.1
+  response: 7E80562F43C10FF
+- expected_values:
+    911_EXH_GAS_T: 498.6
+  response: 7E80562F43C150A
+- expected_values:
+    911_EXH_GAS_T: 550.8
+  response: 7E80562F43C1714

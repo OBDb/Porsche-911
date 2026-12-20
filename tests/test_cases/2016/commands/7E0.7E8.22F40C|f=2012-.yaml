@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F40C|f=2012-
+test_cases:
+- expected_values:
+    911_RPM: 0
+  response: 7E80562F40C0000
+- expected_values:
+    911_RPM: 639
+  response: 7E80562F40C09FC
+- expected_values:
+    911_RPM: 1369.5
+  response: 7E80562F40C1566

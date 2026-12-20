@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221010|fc=1,c=17,f=2012-
+test_cases:
+- expected_values:
+    911_ENGINE_TORQUE: 25.2
+  response: 7E80562101000FC
+- expected_values:
+    911_ENGINE_TORQUE: 25.7
+  response: '7E8056210100101'
+- expected_values:
+    911_ENGINE_TORQUE: 26
+  response: '7E8056210100104'
+- expected_values:
+    911_ENGINE_TORQUE: 26.4
+  response: '7E8056210100108'
+- expected_values:
+    911_ENGINE_TORQUE: 27.3
+  response: '7E8056210100111'

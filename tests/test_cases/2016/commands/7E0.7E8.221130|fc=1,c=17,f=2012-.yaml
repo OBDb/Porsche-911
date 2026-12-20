@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221130|fc=1,c=17,f=2012-
+test_cases:
+- expected_values:
+    911_COOLANT_FAN_1_ACTIVATION: 17.98
+  response: '7E8056211300706'

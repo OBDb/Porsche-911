@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221018|f=2012-
+test_cases:
+- expected_values:
+    911_CLT_FAN_REQ_AC: 20.3979
+  response: '7E8056210180687'
+- expected_values:
+    911_CLT_FAN_REQ_AC: 38.54971
+  response: 7E8056210180C56
+- expected_values:
+    911_CLT_FAN_REQ_AC: 47.55847
+  response: 7E8056210180F38
+- expected_values:
+    911_CLT_FAN_REQ_AC: 48.38855
+  response: 7E8056210180F7C
+- expected_values:
+    911_CLT_FAN_REQ_AC: 49.20642
+  response: 7E8056210180FBF
+- expected_values:
+    911_CLT_FAN_REQ_AC: 50.02429
+  response: '7E8056210181002'

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221504|f=2012-
+test_cases:
+- expected_values:
+    911_ENG_OIL_LEVEL_7E0: 510
+  response: 7E80562150401FE
+- expected_values:
+    911_ENG_OIL_LEVEL_7E0: 512
+  response: '7E8056215040200'
