@@ -1,0 +1,11 @@
+# Observed positive replies; no VIN or session metadata.
+command_id: 7E0.7E8.221328|fc=1,f=2017-2017
+test_cases:
+- expected_values:
+    911_PDK_T_1328: 46
+  response: |-
+    7E80462132856
+- expected_values:
+    911_PDK_T_1328: 47
+  response: |-
+    7E80462132857
