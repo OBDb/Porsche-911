@@ -4,8 +4,14 @@ test_cases:
     911_COOLANT_FAN_1_ACTIVATION: 17.98
   response: '7E8056211300706'
 - expected_values:
+    911_COOLANT_FAN_1_ACTIVATION: 55.62
+  response: 7E80562113015BA
+- expected_values:
     911_COOLANT_FAN_1_ACTIVATION: 68.43
   response: 7E8056211301ABB
 - expected_values:
     911_COOLANT_FAN_1_ACTIVATION: 84.26
   response: 7E80562113020EA
+- expected_values:
+    911_COOLANT_FAN_1_ACTIVATION: 100
+  response: 7E805621130296A

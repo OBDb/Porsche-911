@@ -10,5 +10,5 @@ test_cases:
     911_INJ_QTY_DEV_CYL_2: 28.13
   response: 7E8056211060AFD
 - expected_values:
-    911_INJ_QTY_DEV_CYL_2: 59.01
-  response: 7E805621106170D
+    911_INJ_QTY_DEV_CYL_2: 85.41
+  response: 7E805621106215D
