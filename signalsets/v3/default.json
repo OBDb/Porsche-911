@@ -6,6 +6,26 @@
     { "hdr": "7E1", "type": "transmission" }
   ],
   "commands": [
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1328"}, "freq": 10, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id": "911_PDK_T_1328_RAW", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Transmission temperature candidate (raw)"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1A01"}, "freq": 5, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id": "911_CHARGE_P_1A01_RAW", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Charge air pressure candidate (raw)"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "2564"}, "freq": 3, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id": "911_BOOST_P_2564_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Boost pressure target candidate (raw)"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1D00"}, "freq": 3, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id": "911_MAP_1D00_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Manifold pressure candidate (raw)"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1129"}, "freq": 30, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id": "911_IAT_1129", "path": "Engine", "fmt": { "len": 16, "max": 511.9921875, "div": 128, "unit": "celsius" }, "name": "Intake air temperature candidate (1129)", "description": "Experimental MY2017 decoding; matches standard OBD IAT in stationary test. Physical measurement location and subzero encoding unverified."}
+  ]},
 { "hdr": "70B", "rax": "775", "fcm1": true, "cmd": {"22": "18A0"}, "freq": 5, "filter": { "from": 2015 }, "dbgfilter": { "to": 2015, "years": [2019, 2020, 2021, 2023], "from": 2027 },
   "signals": [
     {"id": "911_TID_RL", "path": "Tires", "fmt": {           "len": 32, "max": 4294967295,                                         "unit": "scalar"  }, "name": "Rear left tire sensor id"},
