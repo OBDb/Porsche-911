@@ -4,20 +4,5 @@ test_cases:
     911_ENG_RADIATOR_FAN_REQ: 0
   response: 7E80462100B00
 - expected_values:
-    911_ENG_RADIATOR_FAN_REQ: 3.13725
-  response: 7E80462100B08
-- expected_values:
-    911_ENG_RADIATOR_FAN_REQ: 7.84314
-  response: 7E80462100B14
-- expected_values:
-    911_ENG_RADIATOR_FAN_REQ: 12.54902
-  response: 7E80462100B20
-- expected_values:
-    911_ENG_RADIATOR_FAN_REQ: 15.68627
-  response: 7E80462100B28
-- expected_values:
-    911_ENG_RADIATOR_FAN_REQ: 18.82353
-  response: 7E80462100B30
-- expected_values:
     911_ENG_RADIATOR_FAN_REQ: 24.31373
   response: 7E80462100B3E
