@@ -1238,6 +1238,10 @@
     {"id": "911_CAM_ADJ_INT_TEST_1",    "path": "Engine", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "offon" }, "name": "Camshaft adjustment intake test bank 1"},
     {"id": "911_CAM_ADJ_OUTLET_TEST_1", "path": "Engine", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "offon" }, "name": "Camshaft adjustment outlet test bank 1"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "4010"}, "freq": 5, "filter": { "from": 2017, "to": 2017 },
+  "signals": [
+    {"id": "911_BRAKE_PRESSURE_RAW", "path": "Control", "fmt": {"bix": 80, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Brake pressure candidate (raw)", "description": "Experimental: responds to brake pedal application on a MY2017 991.2 Carrera S; physical scaling not independently validated."}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "40CE"}, "freq": 1, "filter": { "from": 2012 },
   "signals": [
     {"id": "911_OIL_LEVEL_STATIC", "path": "Engine", "fmt": { "len": 16, "max": 3968, "min": -127, "div": 16, "add": -127, "unit": "millimeters" }, "name": "Oil level, static measurement"}
