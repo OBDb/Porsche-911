@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F42F|f=2012-
+test_cases:
+- expected_values:
+    911_FLI_INPUT: 70.58824
+  response: 7E80462F42FB4

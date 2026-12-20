@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221509|f=2012-
+test_cases:
+- expected_values:
+    911_AMBIENT_AIR_P: 227.604
+  response: 7E80562150916CC
+- expected_values:
+    911_AMBIENT_AIR_P: 258.843
+  response: 7E80562150919ED
+- expected_values:
+    911_AMBIENT_AIR_P: 259.623
+  response: 7E8056215091A01

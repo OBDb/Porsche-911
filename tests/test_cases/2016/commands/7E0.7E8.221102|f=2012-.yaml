@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221102|f=2012-
+test_cases:
+- expected_values:
+    911_EOT_7E0: 15
+  response: '7E80462110237'
+- expected_values:
+    911_EOT_7E0: 77
+  response: '7E80462110275'

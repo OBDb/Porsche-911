@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22101A|fc=1,c=17,f=2012-
+test_cases:
+- expected_values:
+    911_A_C_COMPRESSOR_TORQUE: 57.2
+  response: 7E80562101A023C
+- expected_values:
+    911_A_C_COMPRESSOR_TORQUE: 57.6
+  response: 7E80562101A0240
+- expected_values:
+    911_A_C_COMPRESSOR_TORQUE: 62.8
+  response: 7E80562101A0274

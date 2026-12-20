@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221001|fc=1,f=2012-
+test_cases:
+- expected_values:
+    911_IAT_7E0: -33
+  response: '7E80462100114'
+- expected_values:
+    911_IAT_7E0: -32.25
+  response: '7E80462100115'
+- expected_values:
+    911_IAT_7E0: -15.75
+  response: 7E8046210012B
