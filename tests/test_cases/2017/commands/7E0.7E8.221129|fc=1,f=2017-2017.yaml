@@ -1,0 +1,11 @@
+# Observed positive replies; no VIN or session metadata.
+command_id: 7E0.7E8.221129|fc=1,f=2017-2017
+test_cases:
+- expected_values:
+    911_IAT_1129: 34.6015625
+  response: |-
+    7E805621129114D
+- expected_values:
+    911_IAT_1129: 34.4765625
+  response: |-
+    7E805621129113D
