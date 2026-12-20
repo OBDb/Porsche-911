@@ -11,4 +11,7 @@ test_cases:
   response: 7E80562121C7FFF
 - expected_values:
     911_AIR_FILLING: 100
+  response: 7E80562121CFFFD
+- expected_values:
+    911_AIR_FILLING: 100
   response: 7E80562121CFFFF

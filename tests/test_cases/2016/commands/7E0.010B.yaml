@@ -4,5 +4,5 @@ test_cases:
     MAP: 24
   response: 7E803410B18
 - expected_values:
-    MAP: 106
-  response: 7E803410B6A
+    MAP: 117
+  response: 7E803410B75

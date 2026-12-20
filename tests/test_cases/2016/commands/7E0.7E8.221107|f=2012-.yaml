@@ -7,5 +7,5 @@ test_cases:
     911_INJ_QTY_DEV_CYL_5: 61.44
   response: '7E8056211071800'
 - expected_values:
-    911_INJ_QTY_DEV_CYL_5: 66.78
-  response: 7E8056211071A16
+    911_INJ_QTY_DEV_CYL_5: 82.2
+  response: 7E805621107201C

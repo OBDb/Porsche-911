@@ -5,4 +5,4 @@ test_cases:
   response: 7E80462112D37
 - expected_values:
     911_SPARK_EFF_DEV_PART: 100
-  response: 7E80462112D89
+  response: 7E80462112D8E

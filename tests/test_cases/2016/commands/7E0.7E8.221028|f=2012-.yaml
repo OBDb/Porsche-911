@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     911_DOWNSHIFT_ADAPT_V: 0
   response: '7E8056210280000'
+- expected_values:
+    911_DOWNSHIFT_ADAPT_V: 2.6
+  response: 7E805621028000D
+- expected_values:
+    911_DOWNSHIFT_ADAPT_V: 3
+  response: 7E805621028000F
+- expected_values:
+    911_DOWNSHIFT_ADAPT_V: 6
+  response: 7E805621028001E
+- expected_values:
+    911_DOWNSHIFT_ADAPT_V: 12.4
+  response: 7E805621028003E

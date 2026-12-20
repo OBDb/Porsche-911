@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.221225|f=2012-
 test_cases:
 - expected_values:
-    911_TQ_LOSS_ADPT_IDLE: 793.4
-  response: 7E8056212251EFE
+    911_TQ_LOSS_ADPT_IDLE: 742.5
+  response: 7E8056212251D01
 - expected_values:
-    911_TQ_LOSS_ADPT_IDLE: 947.2
-  response: '7E8056212252500'
+    911_TQ_LOSS_ADPT_IDLE: 921.6
+  response: '7E8056212252400'
 - expected_values:
     911_TQ_LOSS_ADPT_IDLE: 1356.7
   response: 7E80562122534FF
