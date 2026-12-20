@@ -1,0 +1,27 @@
+# Synthetic fixture preserving observed raw field values; other payload bytes zeroed.
+command_id: 7E0.7E8.224010|fc=1,f=2017-2017
+test_cases:
+- expected_values:
+    911_BRAKE_PRESSURE_4010: 0
+  response: |-
+    7E8101D624010000000
+    7E82100000000000000
+    7E82200000000000000
+    7E82300000000000000
+    7E8240000
+- expected_values:
+    911_BRAKE_PRESSURE_4010: 870
+  response: |-
+    7E8101D624010000000
+    7E82100000000000000
+    7E82200570000000000
+    7E82300000000000000
+    7E8240000
+- expected_values:
+    911_BRAKE_PRESSURE_4010: 5670
+  response: |-
+    7E8101D624010000000
+    7E82100000000000000
+    7E82202370000000000
+    7E82300000000000000
+    7E8240000
