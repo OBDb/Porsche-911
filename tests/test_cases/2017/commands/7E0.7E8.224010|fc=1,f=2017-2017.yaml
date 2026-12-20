@@ -1,0 +1,27 @@
+# Synthetic ISO-TP fixtures: unrelated payload bytes zeroed; only the observed raw field values are retained.
+command_id: 7E0.7E8.224010|fc=1,f=2017-2017
+test_cases:
+- expected_values:
+    911_BRAKE_PRESSURE_RAW: 0
+  response: |-
+    7E8101D624010000000
+    7E82100000000000000
+    7E82200000000000000
+    7E82300000000000000
+    7E8240000
+- expected_values:
+    911_BRAKE_PRESSURE_RAW: 567
+  response: |-
+    7E8101D624010000000
+    7E82100000000000000
+    7E82202370000000000
+    7E82300000000000000
+    7E8240000
+- expected_values:
+    911_BRAKE_PRESSURE_RAW: 87
+  response: |-
+    7E8101D624010000000
+    7E82100000000000000
+    7E82200570000000000
+    7E82300000000000000
+    7E8240000
