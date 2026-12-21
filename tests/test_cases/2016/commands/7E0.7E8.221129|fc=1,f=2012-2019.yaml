@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221129|fc=1,f=2012-2019
+test_cases:
+- expected_values:
+    911_IAT: 19.47656
+  response: 7E80562112909BD
+- expected_values:
+    911_IAT: 22.72656
+  response: 7E8056211290B5D
+- expected_values:
+    911_IAT: 23.97656
+  response: 7E8056211290BFD
+- expected_values:
+    911_IAT: 24.10156
+  response: 7E8056211290C0D
+- expected_values:
+    911_IAT: 66.35156
+  response: 7E805621129212D

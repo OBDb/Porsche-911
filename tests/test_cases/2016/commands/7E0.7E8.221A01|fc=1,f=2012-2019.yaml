@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221A01|fc=1,f=2012-2019
+test_cases:
+- expected_values:
+    911_CHARGE_P_RAW: 1203661622
+  response: 7E807621A0147BE6B36
+- expected_values:
+    911_CHARGE_P_RAW: 1203896180
+  response: 7E807621A0147C1FF74
+- expected_values:
+    911_CHARGE_P_RAW: 1203936511
+  response: 7E807621A0147C29CFF
+- expected_values:
+    911_CHARGE_P_RAW: 1203961983
+  response: 7E807621A0147C3007F
+- expected_values:
+    911_CHARGE_P_RAW: 1204038400
+  response: 7E807621A0147C42B00
+- expected_values:
+    911_CHARGE_P_RAW: 1207558879
+  response: 7E807621A0147F9E2DF
+- expected_values:
+    911_CHARGE_P_RAW: 1208017122
+  response: 7E807621A014800E0E2

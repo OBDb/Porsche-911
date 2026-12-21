@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221D01|fc=1,f=2012-2019
+test_cases:
+- expected_values:
+    911_MAP_REQ_RAW: 1187037073
+  response: 7E807621D0146C0BF91
+- expected_values:
+    911_MAP_REQ_RAW: 1187512560
+  response: 7E807621D0146C800F0
+- expected_values:
+    911_MAP_REQ_RAW: 1188697600
+  response: 7E807621D0146DA1600
+- expected_values:
+    911_MAP_REQ_RAW: 1191129595
+  response: 7E807621D0146FF31FB
+- expected_values:
+    911_MAP_REQ_RAW: 1191182523
+  response: 7E807621D01470000BB
+- expected_values:
+    911_MAP_REQ_RAW: 1191968607
+  response: 7E807621D01470BFF5F
+- expected_values:
+    911_MAP_REQ_RAW: 1193579263
+  response: 7E807621D01472492FF
+- expected_values:
+    911_MAP_REQ_RAW: 1208010886
+  response: 7E807621D014800C886

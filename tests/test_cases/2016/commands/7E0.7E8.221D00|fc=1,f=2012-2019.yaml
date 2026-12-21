@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221D00|fc=1,f=2012-2019
+test_cases:
+- expected_values:
+    911_MAP: 22.86719
+  response: 7E805621D000B6F
+- expected_values:
+    911_MAP: 27.99219
+  response: 7E805621D000DFF
+- expected_values:
+    911_MAP: 34
+  response: 7E805621D001100
+- expected_values:
+    911_MAP: 164.26562
+  response: 7E805621D005222
