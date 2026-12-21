@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221100|fc=1,f=2012-2019
+test_cases:
+- expected_values:
+    911_ECT: 23.14844
+  response: 7E8056211000B93
+- expected_values:
+    911_ECT: 47.14844
+  response: '7E8056211001793'
+- expected_values:
+    911_ECT: 83.98438
+  response: 7E80562110029FE
+- expected_values:
+    911_ECT: 88.00781
+  response: 7E8056211002C01
+- expected_values:
+    911_ECT: 102.54688
+  response: '7E8056211003346'

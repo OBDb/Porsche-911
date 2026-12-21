@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222564|fc=1,f=2012-2019
+test_cases:
+- expected_values:
+    911_BOOST_P_REQ_RAW: 16747
+  response: 7E805622564416B
+- expected_values:
+    911_BOOST_P_REQ_RAW: 19195
+  response: 7E8056225644AFB
+- expected_values:
+    911_BOOST_P_REQ_RAW: 23300
+  response: 7E8056225645B04
+- expected_values:
+    911_BOOST_P_REQ_RAW: 24920
+  response: '7E8056225646158'

@@ -6,38 +6,6 @@
     { "hdr": "7E1", "type": "transmission" }
   ],
   "commands": [
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1009"}, "freq": 5, "filter": { "from": 2017, "to": 2017 },
-  "signals": [
-    {"id":"911_VSS_FILTERED_1009","path":"Movement","fmt":{"len":8,"max":255,"unit":"kilometersPerHour"},"name":"Vehicle speed, filtered (candidate)","description":"Experimental MY2017: Correlates with standard OBD vehicle speed."}
-  ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1014"}, "freq": 2, "filter": { "from": 2017, "to": 2017 },
-  "signals": [
-    {"id":"911_GEAR_1014","path":"Transmission","fmt":{"len":8,"max":7,"unit":"scalar"},"name":"Engaged gear candidate","description":"Experimental MY2017: Values 1-7 follow RPM/speed ratio clusters. Zero and reverse not confirmed."}
-  ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1100"}, "freq": 30, "filter": { "from": 2017, "to": 2017 },
-  "signals": [
-    {"id":"911_ECT_1100","path":"Engine","fmt":{"len":16,"max":511.9921875,"div":128,"unit":"celsius"},"name":"Engine coolant temperature candidate","description":"Experimental MY2017: Agrees with standard ECT on two driving sessions."}
-  ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1129"}, "freq": 30, "filter": { "from": 2017, "to": 2017 },
-  "signals": [
-    {"id":"911_IAT_1129","path":"Engine","fmt":{"len":16,"max":511.9921875,"div":128,"unit":"celsius"},"name":"Intake air temperature candidate","description":"Experimental MY2017: Agrees with standard IAT; location and negative encoding unverified."}
-  ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1328"}, "freq": 10, "filter": { "from": 2017, "to": 2017 },
-  "signals": [
-    {"id":"911_PDK_T_1328","path":"Transmission","fmt":{"len":8,"min":-40,"max":215,"add":-40,"unit":"celsius"},"name":"PDK oil temperature candidate","description":"Experimental MY2017: Exact sensing location not independently confirmed."}
-  ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1D00"}, "freq": 5, "filter": { "from": 2017, "to": 2017 },
-  "signals": [
-    {"id":"911_MAP_1D00","path":"Engine","fmt":{"len":16,"max":511.9921875,"div":128,"unit":"kilopascal"},"name":"Intake manifold absolute pressure candidate","description":"Experimental MY2017: Correlates with standard MAP, differences remain."}
-  ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1D01"}, "freq": 5, "filter": { "from": 2017, "to": 2017 },
-  "signals": [
-    {"id":"911_MAP_CMD_1D01_RAW","path":"Engine","fmt":{"len":32,"max":4294967295,"unit":"scalar"},"name":"Intake manifold commanded pressure candidate (raw IEEE-754)","description":"Experimental MY2017: Reinterpret unsigned 32-bit field as big-endian IEEE-754 float in Pa then divide by 1000 for kPa; schema lacks float support."}
-  ]},
-{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "4010"}, "freq": 5, "filter": { "from": 2017, "to": 2017 },
-  "signals": [
-    {"id":"911_BRAKE_PRESSURE_4010","path":"Control","fmt":{"bix":80,"len":16,"max":655350,"mul":10,"unit":"kilopascal"},"name":"Brake pressure candidate","description":"Experimental MY2017: Pedal response confirmed; 10 kPa/count assumed and not reference-calibrated. Not for safety decisions."}
-  ]},
 { "hdr": "70B", "rax": "775", "fcm1": true, "cmd": {"22": "18A0"}, "freq": 5, "filter": { "from": 2015 }, "dbgfilter": { "to": 2015, "years": [2019, 2020, 2021, 2023], "from": 2027 },
   "signals": [
     {"id": "911_TID_RL", "path": "Tires", "fmt": {           "len": 32, "max": 4294967295,                                         "unit": "scalar"  }, "name": "Rear left tire sensor id"},
@@ -285,7 +253,7 @@
   "signals": [
     {"id": "911_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "028D"}, "freq": 1, "filter": { "to": 2011, "from": 2020 }, "dbgfilter": { "to": 2024, "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "028D"}, "freq": 1, "filter": { "to": 2011, "from": 2020 }, "dbgfilter": { "to": 2004, "years": [2006, 2007, 2008, 2009, 2010, 2011, 2020, 2021, 2022, 2023, 2024], "from": 2027 },
   "signals": [
     {"id": "911_ECU_TEMP", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "nullmin": -273.1, "unit": "celsius" }, "name": "Control module temperature"}
   ]},
@@ -313,6 +281,10 @@
   "signals": [
     {"id": "911_FLI", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "1009"}, "freq": 0.25, "filter": { "from": 2012, "to": 2019 }, "dbgfilter": { "to": 2015, "from": 2017 },
+  "signals": [
+    {"id": "911_VSS_FILTERED", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed, filtered", "suggestedMetric": "speed"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "100B"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2015, "years": [2018, 2019, 2020, 2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "911_ENG_RADIATOR_FAN_REQ", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Engine radiator fan request"}
@@ -324,6 +296,10 @@
 { "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "cmd": {"22": "1010"}, "freq": 0.25, "filter": { "from": 2012 }, "dbgfilter": { "to": 2015, "years": [2018, 2019, 2020, 2021, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "911_ENGINE_TORQUE", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Engine torque"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "1014"}, "freq": 0.25, "filter": { "from": 2012, "to": 2019 }, "dbgfilter": { "to": 2015, "from": 2017 },
+  "signals": [
+    {"id": "911_GEAR_V3", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engaged gear"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "cmd": {"22": "1017"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2015, "years": [2018, 2019, 2020, 2021, 2022, 2023], "from": 2025 },
   "signals": [
@@ -445,6 +421,10 @@
   "signals": [
     {"id": "911_VLV_TIM_DIFF_ACT_SET", "path": "Engine", "fmt": { "len": 16, "max": 511.9843, "min": -512, "div": 64, "sign": true, "unit": "degrees" }, "name": "Valve timing, the difference between the, actual and the set angle"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "1100"}, "freq": 5, "filter": { "from": 2012, "to": 2019 }, "dbgfilter": { "to": 2015, "from": 2017 },
+  "signals": [
+    {"id": "911_ECT", "path": "Engine", "fmt": { "len": 16, "max": 511.99, "div": 128, "unit": "celsius" }, "name": "Engine coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1102"}, "freq": 5, "filter": { "from": 2012 }, "dbgfilter": { "to": 2015, "from": 2018 },
   "signals": [
     {"id": "911_EOT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
@@ -480,6 +460,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1128"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "911_CAM_ADPT_EXH_BANK_1", "path": "Engine", "fmt": { "len": 16, "max": 655.34, "min": -655.36, "div": 50, "sign": true, "unit": "degrees" }, "name": "Camshaft adaptation, exhaust bank 1, phase position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "1129"}, "freq": 5, "filter": { "from": 2012, "to": 2019 }, "dbgfilter": { "to": 2015, "years": [2017], "from": 2019 },
+  "signals": [
+    {"id": "911_IAT", "path": "Engine", "fmt": { "len": 16, "max": 511.99, "div": 128, "nullmax": 200, "unit": "celsius" }, "name": "Intake air temperature", "suggestedMetric": "intakeAirTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "112C"}, "freq": 1, "filter": { "to": 2019 }, "dbgfilter": { "to": 2004, "years": [2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015] },
   "signals": [
@@ -784,6 +768,10 @@
 { "hdr": "7E0", "rax": "7E8", "pri": "17", "fcm1": true, "cmd": {"22": "12B0"}, "freq": 0.25, "filter": { "from": 2012 }, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "911_ACCELERATION_29BIT", "path": "Movement", "fmt": { "len": 16, "max": 32.767, "min": -32.768, "mul": 10, "div": 10000, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Acceleration"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "1328"}, "freq": 5, "filter": { "from": 2012, "to": 2019 }, "dbgfilter": { "to": 2015, "from": 2017 },
+  "signals": [
+    {"id": "911_PDK_T", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission oil temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "133B"}, "freq": 0.25, "filter": { "from": 2012, "to": 2019 }, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
@@ -1181,6 +1169,18 @@
   "signals": [
     {"id": "911_BRAKE_P_7E0", "path": "Control", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100, "sign": true, "unit": "unknown" }, "name": "Brake pressure"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "1A01"}, "freq": 1, "filter": { "from": 2012, "to": 2019 }, "dbgfilter": { "to": 2015, "from": 2017 },
+  "signals": [
+    {"id": "911_CHARGE_P_RAW", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Charge air pressure, raw"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "1D00"}, "freq": 1, "filter": { "from": 2012, "to": 2019 }, "dbgfilter": { "to": 2015, "from": 2017 },
+  "signals": [
+    {"id": "911_MAP", "path": "Engine", "fmt": { "len": 16, "max": 511.99, "div": 128, "unit": "kilopascal" }, "name": "Intake manifold absolute pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "1D01"}, "freq": 1, "filter": { "from": 2012, "to": 2019 }, "dbgfilter": { "to": 2015, "from": 2017 },
+  "signals": [
+    {"id": "911_MAP_REQ_RAW", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Commanded intake manifold pressure, raw"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2006"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "911_OIL_FILL_LEVEL", "path": "Engine", "fmt": { "len": 16, "max": 1966.02, "min": -1966.08, "mul": 0.06, "sign": true, "unit": "millimeters" }, "name": "Oil fill level"}
@@ -1217,17 +1217,21 @@
   "signals": [
     {"id": "911_CHARGE_AIR_P_ACTUAL", "path": "Battery", "fmt": { "len": 16, "max": 5242.8, "mul": 0.08, "unit": "unknown" }, "name": "Charge air pressure: actual"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2061"}, "freq": 0.25, "filter": { "to": 2011, "from": 2020 }, "dbgfilter": { "to": 2024, "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2061"}, "freq": 0.25, "filter": { "to": 2011, "from": 2020 }, "dbgfilter": { "to": 2004, "years": [2006, 2007, 2008, 2009, 2010, 2011, 2020, 2021, 2022, 2023, 2024], "from": 2027 },
   "signals": [
     {"id": "911_APP_POS1", "path": "Control.Pedals", "fmt": { "len": 16, "max": 65, "div": 1000, "nullmax": 65, "unit": "volts" }, "name": "Accelerator pedal position sensor 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2062"}, "freq": 0.25, "filter": { "to": 2011, "from": 2020 }, "dbgfilter": { "to": 2024, "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2062"}, "freq": 0.25, "filter": { "to": 2011, "from": 2020 }, "dbgfilter": { "to": 2004, "years": [2006, 2007, 2008, 2009, 2010, 2011, 2020, 2021, 2022, 2023, 2024], "from": 2027 },
   "signals": [
     {"id": "911_APP_POS2", "path": "Control.Pedals", "fmt": { "len": 16, "max": 65, "div": 1000, "nullmax": 65, "unit": "volts" }, "name": "Accelerator pedal position sensor 2"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2206"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2015, "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024], "from": 2026 },
   "signals": [
     {"id": "911_FUEL_LEVEL_7E0_2206", "path": "Fuel", "fmt": { "len": 8, "max": 255, "nullmax": 255, "unit": "liters" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "2564"}, "freq": 1, "filter": { "from": 2012, "to": 2019 }, "dbgfilter": { "to": 2015, "from": 2017 },
+  "signals": [
+    {"id": "911_BOOST_P_REQ_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Requested boost pressure, raw"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2609"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
@@ -1269,6 +1273,10 @@
     {"id": "911_KNOCK_SENS_4_TEST",     "path": "Engine", "fmt": {"bix": 3, "len": 1, "max": 1, "unit": "offon" }, "name": "Knock sensor 4 test"},
     {"id": "911_CAM_ADJ_INT_TEST_1",    "path": "Engine", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "offon" }, "name": "Camshaft adjustment intake test bank 1"},
     {"id": "911_CAM_ADJ_OUTLET_TEST_1", "path": "Engine", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "offon" }, "name": "Camshaft adjustment outlet test bank 1"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "cmd": {"22": "4010"}, "freq": 0.25, "filter": { "from": 2012, "to": 2019 }, "dbgfilter": { "to": 2015, "from": 2017 },
+  "signals": [
+    {"id": "911_BRAKE_P_V2", "path": "Control", "fmt": {"bix": 80, "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "Brake pressure"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "40CE"}, "freq": 1, "filter": { "from": 2012 },
   "signals": [
@@ -1409,19 +1417,19 @@
     {"id": "911_BRAKE_PRESSED",        "path": "Control", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "offon" }, "name": "Brake"},
     {"id": "911_BRAKE_LIGHT_ON",       "path": "Control", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Brake light"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1001"}, "freq": 0.25, "filter": { "from": 2023 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1001"}, "freq": 0.25, "filter": { "from": 2023 }, "dbgfilter": { "to": 2023, "from": 2027 },
   "signals": [
     {"id": "911_TIRE_FR_SPD", "path": "Movement", "fmt": { "len": 16, "max": 255, "div": 10, "nullmax": 255, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1002"}, "freq": 0.25, "filter": { "from": 2023 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1002"}, "freq": 0.25, "filter": { "from": 2023 }, "dbgfilter": { "to": 2023, "from": 2027 },
   "signals": [
     {"id": "911_TIRE_FL_SPD", "path": "Movement", "fmt": { "len": 16, "max": 255, "div": 10, "nullmax": 255, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1003"}, "freq": 0.25, "filter": { "from": 2023 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1003"}, "freq": 0.25, "filter": { "from": 2023 }, "dbgfilter": { "to": 2023, "from": 2027 },
   "signals": [
     {"id": "911_TIRE_RR_SPD", "path": "Movement", "fmt": { "len": 16, "max": 255, "div": 10, "nullmax": 255, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1004"}, "freq": 0.25, "filter": { "from": 2023 },
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "1004"}, "freq": 0.25, "filter": { "from": 2023 }, "dbgfilter": { "to": 2023, "from": 2027 },
   "signals": [
     {"id": "911_TIRE_RL_SPD", "path": "Movement", "fmt": { "len": 16, "max": 255, "div": 10, "nullmax": 255, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
   ]},
