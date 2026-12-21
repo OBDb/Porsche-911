@@ -4,5 +4,5 @@ test_cases:
     911_SHORT_TERM_FUEL_TRIM_1: -8.59375
   response: 7E80462F40675
 - expected_values:
-    911_SHORT_TERM_FUEL_TRIM_1: 8.59375
-  response: 7E80462F4068B
+    911_SHORT_TERM_FUEL_TRIM_1: 14.84375
+  response: 7E80462F40693

@@ -10,5 +10,5 @@ test_cases:
     911_A_C_COMPRESSOR_TORQUE: 76.8
   response: 7E80562101A0300
 - expected_values:
-    911_A_C_COMPRESSOR_TORQUE: -1899.2
-  response: 7E80562101AB5D0
+    911_A_C_COMPRESSOR_TORQUE: -1120
+  response: 7E80562101AD440

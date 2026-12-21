@@ -1,6 +1,18 @@
 command_id: 7E0.7E8.22F42F|f=2012-
 test_cases:
 - expected_values:
+    911_FLI_INPUT: 56.07843
+  response: 7E80462F42F8F
+- expected_values:
+    911_FLI_INPUT: 58.03922
+  response: 7E80462F42F94
+- expected_values:
+    911_FLI_INPUT: 59.60784
+  response: 7E80462F42F98
+- expected_values:
+    911_FLI_INPUT: 61.17647
+  response: 7E80462F42F9C
+- expected_values:
     911_FLI_INPUT: 62.7451
   response: 7E80462F42FA0
 - expected_values:

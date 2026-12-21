@@ -1,17 +1,8 @@
 command_id: 7E0.7E8.22101B|fc=1,c=17,f=2012-
 test_cases:
 - expected_values:
-    911_GENERATOR_TORQUE_REQUEST: 2.9
-  response: 7E80562101B001D
-- expected_values:
-    911_GENERATOR_TORQUE_REQUEST: 3.5
-  response: 7E80562101B0023
-- expected_values:
-    911_GENERATOR_TORQUE_REQUEST: 3.6
-  response: 7E80562101B0024
-- expected_values:
-    911_GENERATOR_TORQUE_REQUEST: 4.1
-  response: 7E80562101B0029
+    911_GENERATOR_TORQUE_REQUEST: 1.9
+  response: 7E80562101B0013
 - expected_values:
     911_GENERATOR_TORQUE_REQUEST: 4.5
   response: 7E80562101B002D
