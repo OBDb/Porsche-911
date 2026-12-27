@@ -126,6 +126,8 @@ supported_commands_by_ecu:
 unsupported_commands_by_ecu:
   "686A":
   - 686A.0104|p=9141-2:LOAD_PCT
+  - 686A.0105|p=9141-2:ECT
+  - 686A.010C|p=9141-2:RPM
   - 686A.0131|p=9141-2:CLR_DIST
   - 686A.0143|p=9141-2:LOAD_ABS
   - 686A.0144|p=9141-2:EQ_RAT
