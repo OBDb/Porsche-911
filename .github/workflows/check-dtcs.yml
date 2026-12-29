@@ -1,0 +1,43 @@
+name: Check trouble codes
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      REPO: ${{ github.event.repository.name }}
+      GIT_TERMINAL_PROMPT: '0'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: OBDb/.schemas
+          path: .schemas
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - run: pip install jsonschema~=4.23.0
+
+      # Each clone can name another parent, so list them again until nothing changes.
+      # A make or model can have no repository, so a failed clone is left for the check.
+      - name: Clone the repositories above this one
+        run: |
+          mkdir above
+          before=none
+          while parents=$(python .schemas/dtc_cli.py parents dtcs --repo "$REPO" --repos above) && [ "$parents" != "$before" ]; do
+            for parent in $parents; do
+              [ -d "above/$parent" ] || git clone --quiet --depth 1 "https://github.com/OBDb/$parent.git" "above/$parent" || true
+            done
+            before=$parents
+          done
+
+      - name: Check the entries
+        run: python .schemas/dtc_cli.py check dtcs --repo "$REPO" --repos above
